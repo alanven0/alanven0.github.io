@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草如碧丝_春日野趣与自然疗愈_青草如碧丝文化社</title>
+<meta name="description" content="青草如碧丝文化社专注春日青草如碧丝主题创作、自然疗愈与户外野趣体验，分享青草如碧丝的摄影、诗句、活动与品牌故事。">
+<meta name="keywords" content="青草如碧丝,春日野趣,自然疗愈,青草摄影,文化社">
+<meta name="author" content="青草如碧丝文化社">
+<meta property="og:title" content="青草如碧丝_春日野趣与自然疗愈_青草如碧丝文化社">
+<meta property="og:description" content="青草如碧丝文化社专注春日青草如碧丝主题创作、自然疗愈与户外野趣体验。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2f7d5a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f7d5a'/%3E%3Cpath d='M14 46c6-16 14-24 36-26-4 16-14 22-24 24' fill='none' stroke='%23d7f2df' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "青草如碧丝文化社",
+  "alternateName": "青草如碧丝",
+  "description": "专注春日青草如碧丝主题的创作、自然疗愈与户外野趣体验品牌。",
+  "url": "https://www.qingcaorubisi.example/",
+  "logo": "https://www.qingcaorubisi.example/logo.svg",
+  "foundingDate": "2019-03-21",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.qingcaorubisi.example/weibo",
+    "https://www.qingcaorubisi.example/xiaohongshu"
+  ]
+}
+</script>
+<style>
+:root{
+  --green:#2f7d5a;
+  --green-dark:#1f5a40;
+  --green-soft:#e6f3ea;
+  --mint:#a8d8b9;
+  --ink:#1d2a24;
+  --ink-soft:#4a5c53;
+  --paper:#f7faf7;
+  --line:#d6e6db;
+  --accent:#c9922f;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,90,64,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 10px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.2vw,2.05rem)}
+h3{font-size:clamp(1.1rem,1.3vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--green-dark)}
+.logo svg{width:34px;height:34px;flex:0 0 auto}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--green-soft);border:1px solid var(--line);
+  color:var(--green-dark);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--green-soft);color:var(--green-dark);text-decoration:none}
+.search-form{display:flex;gap:.4rem;align-items:center}
+.search-form input{
+  width:11rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-form input:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 3px rgba(47,125,90,.15)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;border-radius:999px;padding:.6rem 1.2rem;cursor:pointer;
+  font-size:.95rem;font-weight:700;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s;
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 6px 18px rgba(47,125,90,.25)}
+.btn-primary:hover{background:var(--green-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:var(--green-dark);border:1.5px solid var(--green)}
+.btn-ghost:hover{background:var(--green-soft);transform:translateY(-2px);text-decoration:none}
+small, .tiny{font-size:.85rem}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#1f5a40 0%,#2f7d5a 55%,#5aa97c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:4rem 0 4.4rem}
+.hero h1{font-size:clamp(2rem,4.4vw,3.4rem);margin-bottom:.5rem;text-shadow:0 2px 20px rgba(0,0,0,.2)}
+.hero .lead{font-size:clamp(1rem,1.4vw,1.15rem);color:#e7f5ec;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:.3rem .8rem;border-radius:999px;font-size:.85rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.75)}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-photo{
+  border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);
+  border:6px solid rgba(255,255,255,.18);transform:rotate(1.2deg);
+}
+.hero-photo img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* section base */
+section{padding:3.6rem 0}
+.section-head{max-width:56rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--green);font-weight:700;letter-spacing:.14em;font-size:.82rem;text-transform:uppercase}
+.section-head p{color:var(--ink-soft)}
+.bg-soft{background:var(--green-soft)}
+.bg-white{background:#fff}
+
+/* intro cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 14px rgba(31,90,64,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--mint)}
+.card h3{color:var(--green-dark)}
+.card p{color:var(--ink-soft);margin-bottom:0}
+.card .num{display:inline-block;font-weight:800;color:var(--accent);font-size:.85rem;letter-spacing:.12em;margin-bottom:.4rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--green);color:var(--green-dark)}
+.chip.is-active{background:var(--green);border-color:var(--green);color:#fff}
+.filter-status{font-size:.88rem;color:var(--ink-soft);margin-left:auto}
+
+/* article cards */
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.post:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.post-img{overflow:hidden;background:var(--green-soft)}
+.post-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.post:hover .post-img img{transform:scale(1.06)}
+.post-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.post-tag{font-size:.78rem;font-weight:700;color:var(--green);letter-spacing:.08em}
+.post h3{font-size:1.06rem;margin:.35rem 0 .5rem}
+.post p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.post-meta{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.85rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.8rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#f2f8f4;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:999px;padding:.28rem .7rem;cursor:pointer;font-size:.82rem;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.icon-btn:hover{background:var(--green-soft);color:var(--green-dark);border-color:var(--mint)}
+.icon-btn:active{transform:scale(.95)}
+.icon-btn.liked{background:var(--green);border-color:var(--green);color:#fff}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* split story */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.stat-row{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem}
+.stat b{display:block;font-size:1.7rem;color:var(--green-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* events timeline */
+.timeline{display:grid;gap:1.1rem}
+.event{
+  display:grid;grid-template-columns:7rem 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--green);
+  border-radius:14px;padding:1rem 1.3rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.event:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.event-date{font-weight:800;color:var(--green-dark)}
+.event-date small{display:block;font-weight:500;color:var(--ink-soft)}
+.event h3{margin:0 0 .25rem;font-size:1.02rem}
+.event p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 3rem 1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;color:var(--green);font-weight:400;transition:transform .25s;
+}
+.faq-item.open .faq-q::after{content:"−";transform:translateY(-50%) rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-a p{padding-bottom:1rem;margin:0}
+.faq-item.open .faq-a{max-height:32rem}
+
+/* comments */
+.comment-list{display:grid;gap:.9rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem}
+.comment-head{display:flex;gap:.6rem;align-items:center;margin-bottom:.4rem;font-size:.9rem}
+.avatar{width:32px;height:32px;border-radius:50%;background:var(--mint);color:var(--green-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:0 0 auto}
+.comment-time{margin-left:auto;color:#7f9488;font-size:.8rem}
+.comment p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.comment-form{display:grid;gap:.6rem;margin-top:1.2rem}
+.comment-form textarea{
+  width:100%;min-height:92px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-family:inherit;font-size:.94rem;resize:vertical;background:#fff;color:var(--ink);
+}
+.comment-form textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(47,125,90,.15)}
+
+/* footer */
+.site-footer{background:#173326;color:#cfe3d6;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#a8d8b9}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.45rem;font-size:.92rem}
+.site-footer p{font-size:.92rem;color:#b6cfc0}
+.footer-bottom{border-top:1px solid rgba(207,227,214,.18);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#9fbdab}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#173326;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,51,38,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:180;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--green);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 8px 22px rgba(47,125,90,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .hero-photo{max-width:640px;transform:none}
+  .grid-3,.posts{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .header-inner{gap:.6rem}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.5rem;margin-top:.4rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .search-form{width:100%;order:3}
+  .search-form input{flex:1;width:auto}
+  .grid-3,.posts,.grid-2,.split{grid-template-columns:1fr}
+  .event{grid-template-columns:1fr;gap:.4rem}
+  .filter-status{margin-left:0;width:100%}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:.8rem;bottom:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="青草如碧丝 首页">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2f7d5a"/><path d="M14 46c6-16 14-24 36-26-4 16-14 22-24 24" fill="none" stroke="#d7f2df" stroke-width="4" stroke-linecap="round"/><path d="M22 50c2-7 6-12 12-15" fill="none" stroke="#a8d8b9" stroke-width="3" stroke-linecap="round"/></svg>
+      <span>青草如碧丝</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about">品牌缘起</a>
+      <a href="#themes">主题专栏</a>
+      <a href="#journal">作品集锦</a>
+      <a href="#story">故事与数据</a>
+      <a href="#events">活动日程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <form class="search-form" role="search" id="searchForm" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索青草如碧丝主题" aria-label="搜索作品">
+      <button class="btn btn-primary" type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="hero-tags"><span>春日野趣</span><span>自然疗愈</span><span>青草摄影</span><span>诗句与手作</span></p>
+        <h1 id="heroTitle">青草如碧丝，把春天写成可以贴近的生活</h1>
+        <p class="lead">青草如碧丝，是我们在每个早春反复确认的信号：泥土松动，草叶返青，城市边缘的河滩重新有了呼吸。我们以青草如碧丝为线索，组织踏青、摄影、诗会与手作，把一株细草的生长过程变成可阅读、可参与、可带回家的日常体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#journal">浏览作品集锦</a>
+          <a class="btn btn-ghost" href="#events">查看本月活动</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="清晨阳光下成片青草如碧丝般铺满缓坡草地" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Brand Origin</p>
+        <h2 id="aboutTitle">从一句“青草如碧丝”开始的踏青计划</h2>
+        <p>2019年3月，六位摄影爱好者与植物学爱好者在江南一条无名河堤相遇，草叶上的露水在逆光里连成细丝，像被风吹散的碧色丝线。那天我们记下“青草如碧丝”四个字，也决定把这个观察延续成一件长期的事：记录青草如碧丝的物候节律，带更多人重新学会低头看草。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01 / 观察</span>
+          <h3>物候记录</h3>
+          <p>巡草人每七日记录一次样地草高、叶色与湿度，把青草如碧丝的时刻拆解成可对照的数据。记录不追求精确到毫米，而是让观者理解“碧丝”是颜色，也是湿度、光照与时间的共同产物。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 创作</span>
+          <h3>影像与诗</h3>
+          <p>我们鼓励参与者在草地上写一首三行诗，或只拍一张低角度的草叶特写。青草如碧丝主题的影像不强调宏大风景，更在意贴近地面的视角，让普通人在自家小区草坪也能完成一次创作。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 疗愈</span>
+          <h3>自然放松</h3>
+          <p>青草如碧丝的触摸、气味与沙沙声，本身就是低成本的放松方式。我们把注意力放回脚底和指尖，用缓慢行走、深呼吸和观察云影的方式，把春日的松弛感固定成一种可以重复的习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="bg-white" aria-labelledby="themesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Themes</p>
+        <h2 id="themesTitle">围绕青草如碧丝的四个主题方向</h2>
+        <p>“青草如碧丝”既是视觉主题，也是生活方式的入口。以下四个方向分别对应观看、行走、创作与留存，彼此独立又互相补足，构成我们对青草如碧丝最完整的理解。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>视角：低下去，才看得见“丝”</h3>
+          <p>站立俯视时，草只是地面颜色；当镜头下降到膝高甚至贴地，逆光里的草叶才会呈现丝状质感。我们在青草如碧丝摄影课里反复强调三件事：低机位、侧逆光、对焦在前景最亮的一根草叶上。清晨七点到九点，露水未干，是最容易得到青草如碧丝画面的时段。</p>
+        </article>
+        <article class="card">
+          <h3>行走：用慢速丈量一片绿</h3>
+          <p>踏青不是赶路。我们设计的青草如碧丝路线通常不超过三公里，每隔五百米设一个停留点，允许参与者赤脚走十步、闭眼听三十秒、记录一种野草名称。速度慢下来之后，草叶的摩擦声、土壤的湿度、飞虫的振翅都会变得清晰，青草如碧丝不再只是远处的颜色。</p>
+        </article>
+        <article class="card">
+          <h3>创作：三行诗与草木拓印</h3>
+          <p>在青草如碧丝主题工作坊里，我们把一片草叶压在素麻布上，用小木锤敲出叶脉的轮廓，再用青绿颜料固色，完成一张可带走的草木拓印。旁边配一首三行诗，诗不必写草，只需写下当天最具体的一个细节，比如“鞋底沾了七片碎叶”。</p>
+        </article>
+        <article class="card">
+          <h3>留存：把春天装进小本子</h3>
+          <p>青草如碧丝观察手册是一本可以随身携带的薄册子，内含草叶速写页、色卡比对页与一张湿度记录表。使用者只需在周末散步时填写三行，长期积累后，就能看到同一片草地在春天里颜色和高度缓慢变化的轨迹，这也是青草如碧丝最朴素的纪念方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Journal</p>
+        <h2 id="journalTitle">青草如碧丝作品集锦</h2>
+        <p>这里汇集摄影、散文与手作三类作品，点击标签可按主题筛选，也可以使用页面上方搜索框快速定位。每件作品都带有点赞与收藏按钮，方便你记录喜欢的青草如碧丝片段。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="chip is-active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="photo">摄影</button>
+        <button class="chip" type="button" data-filter="essay">散文</button>
+        <button class="chip" type="button" data-filter="craft">手作</button>
+        <span class="filter-status" id="filterStatus" role="status">共 6 件作品</span>
+      </div>
+
+      <div class="posts" id="postGrid">
+        <article class="post" data-tags="photo">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="逆光下青草如碧丝般透亮的草叶特写" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <span class="post-tag">摄影 · 晨光</span>
+            <h3>露水未干时的青草如碧丝</h3>
+            <p>拍摄于三月的河堤，镜头贴近地面，利用低角度逆光让每一根草叶都带上亮边，青草如碧丝的质感在焦外柔化成一片流动的绿。</p>
+            <div class="post-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-title="露水未干时的青草如碧丝">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="essay">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=70" alt="晨雾中大片青草如碧丝般铺展的田野" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <span class="post-tag">散文 · 物候</span>
+            <h3>一格一格看青草如碧丝返青</h3>
+            <p>把同一块草地的颜色做成九宫格，从枯黄到青绿用了整整二十一天。青草如碧丝不是突然出现的，它经历过霜、雨、短暂的倒春寒和一次被踩踏后的重新直立。</p>
+            <div class="post-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-title="一格一格看青草如碧丝返青">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="craft">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="用青草如碧丝形态的草叶制作的草木拓印布" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <span class="post-tag">手作 · 拓印</span>
+            <h3>把青草如碧丝敲进一块麻布</h3>
+            <p>选三片叶脉清晰的草叶，背面朝上压在素麻布上，隔一层纸巾连续敲击，叶绿素会留下青草如碧丝般淡淡的纹路，晾干后颜色会逐渐变深。</p>
+            <div class="post-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-title="把青草如碧丝敲进一块麻布">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="photo">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=700&q=70" alt="山坡上青草如碧丝与远处树影构成的春日风景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <span class="post-tag">摄影 · 山坡</span>
+            <h3>草坡上的青草如碧丝与云影</h3>
+            <p>云影掠过时，整片草坡的明暗在十几秒内翻转。我们连续拍摄三十张，最终留下阴影边界正好横切青草如碧丝画面的一帧。</p>
+            <div class="post-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">152</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-title="草坡上的青草如碧丝与云影">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="essay">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=700&q=70" alt="城市公园里青草如碧丝般的草坪与步道" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <span class="post-tag">散文 · 城市</span>
+            <h3>在小区草坪找到青草如碧丝</h3>
+            <p>不必远行，楼下二十平方米的草坪同样可以练习观察。青草如碧丝的画面藏在排水口边缘、树根裂缝和儿童滑梯的阴影里，那些草长得最野，也最有姿态。</p>
+            <div class="post-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">87</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-title="在小区草坪找到青草如碧丝">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="craft">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="以青草如碧丝为灵感的青绿色植物标本画" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <span class="post-tag">手作 · 标本</span>
+            <h3>青草如碧丝色卡植物标本画</h3>
+            <p>把不同时期的草叶压制成标本，按由黄到绿的顺序排列在卡纸上，旁边标注采集日期与天气。青草如碧丝的生命周期，就浓缩在一件可以挂在墙上的作品里。</p>
+            <div class="post-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">63</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-title="青草如碧丝色卡植物标本画">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="bg-soft" aria-labelledby="storyTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" alt="参与者在林间草地开展青草如碧丝自然漫步活动" loading="lazy" width="800" height="640">
+      </figure>
+      <div>
+        <p class="kicker">Our Story</p>
+        <h2 id="storyTitle">一群人，七年，把青草如碧丝做成日常</h2>
+        <p>从第一场只有九个参与者的河堤散步，到如今每年春季组织数十场青草如碧丝主题活动，我们始终没有把这件事做成观光项目。我们更愿意把它看成一种缓慢的内容积累：记录草叶的颜色、整理参与者的句子、保存每一次拓印留下的纹路。</p>
+        <p>七年间，我们与植物老师、插画师、声音采集者和社区志愿者的合作，让青草如碧丝从单一视觉主题扩展成可体验的生活方式。有人因为一次青草如碧丝摄影课开始每天早起散步，也有人把草木拓印的布包送给远方的朋友，附带一张写着三行小字的卡片。</p>
+        <div class="stat-row">
+          <div class="stat"><b>7</b><span>年春季持续记录</span></div>
+          <div class="stat"><b>240+</b><span>场自然漫步活动</span></div>
+          <div class="stat"><b>8600</b><span>位参与过的朋友</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" class="bg-white" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Schedule</p>
+        <h2 id="eventsTitle">青草如碧丝春季活动日程</h2>
+        <p>活动均以小规模、慢节奏为原则，报名后会在活动前一天收到集合点与装备提示。若遇雨天，青草如碧丝主题会转为室内手作场次，观感与拍照建议也会相应调整。</p>
+      </div>
+      <div class="timeline">
+        <article class="event">
+          <div class="event-date">03.21<small>周六 07:00</small></div>
+          <div>
+            <h3>河堤晨光拍摄 · 青草如碧丝主题</h3>
+            <p>沿三公里河堤慢行，讲解低机位与逆光技巧，现场完成一组青草如碧丝草叶特写作业。</p>
+          </div>
+          <a class="btn btn-ghost" href="#contact">预约名额</a>
+        </article>
+        <article class="event">
+          <div class="event-date">04.05<small>周日 09:30</small></div>
+          <div>
+            <h3>草地三行诗工作坊</h3>
+            <p>带着青草如碧丝的色卡走进草坪，写下当天最具体的细节，最后围坐朗读并交换卡片。</p>
+          </div>
+          <a class="btn btn-ghost" href="#contact">预约名额</a>
+        </article>
+        <article class="event">
+          <div class="event-date">04.19<small>周日 14:00</small></div>
+          <div>
+            <h3>草木拓印与青草如碧丝标本制作</h3>
+            <p>学习压叶、敲拓与固色步骤，带走一块素麻布和一张青草如碧丝色卡标本。</p>
+          </div>
+          <a class="btn btn-ghost" href="#contact">预约名额</a>
+        </article>
+        <article class="event">
+          <div class="event-date">05.03<small>周日 08:30</small></div>
+          <div>
+            <h3>亲子自然观察 · 青草如碧丝手册</h3>
+            <p>为家庭设计的三公里慢行与观察任务，孩子负责填写草高与湿度，家长负责拍照与记录。</p>
+          </div>
+          <a class="btn btn-ghost" href="#contact">预约名额</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">关于青草如碧丝的常见问答</h2>
+        <p>以下问题来自活动报名与内容评论区，点击标题可展开答案。若没有找到需要的说明，欢迎通过页面底部的联系入口留言。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青草如碧丝活动需要专业设备吗？</button>
+          <div class="faq-a"><p>不需要。普通手机即可完成青草如碧丝的画面拍摄，关键是降低机位、利用侧逆光，并在对焦时手动点选前景最亮的一根草叶。现场也会准备少量反光板和简易支架供借用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">活动对体力有要求吗？</button>
+          <div class="faq-a"><p>青草如碧丝主题路线一般不超过三公里，以平缓草地与河堤为主，途中设多个停留点，适合亲子与长辈同行。行走速度按最慢者调整，不设竞速环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要提前准备什么装备？</button>
+          <div class="faq-a"><p>建议穿防滑鞋并备一件薄外套，携带饮用水与一条擦手巾。青草如碧丝的观察手册和色卡由我们统一提供，参与拓印与标本场次时还会发放棉手套。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">雨天活动如何安排？</button>
+          <div class="faq-a"><p>中雨以上会启用备选室内空间，内容调整为青草如碧丝主题的诗句分享与拓印手作，已报名的朋友会提前一天收到改期或转移通知，名额可顺延至下一场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品可以投稿到青草如碧丝作品集锦吗？</button>
+          <div class="faq-a"><p>可以。我们每月开放一次投稿窗口，接受摄影、短篇文字与手作照片三类作品，需附上拍摄或制作时间与简要说明。入选作品会在作品集锦中展示，并署名感谢。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="bg-soft" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Contact</p>
+        <h2 id="contactTitle">联系青草如碧丝文化社</h2>
+        <p>活动预约、企业团建合作、作品投稿与媒体采访，都可以从这里开始。我们也欢迎你留下关于青草如碧丝主题的一句观察，我们会挑选其中一些分享在月度通讯里。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>活动预约</h3>
+          <p>请说明意向场次、参与人数与联系人方式，我们在两个工作日内回复确认。</p>
+        </article>
+        <article class="card">
+          <h3>合作与团建</h3>
+          <p>可定制青草如碧丝摄影课、草木拓印与自然漫步组合方案，支持十至六十人团队。</p>
+        </article>
+        <article class="card">
+          <h3>投稿与媒体</h3>
+          <p>投稿请附作品原图与简短说明；媒体采访请注明栏目与预计发布时间。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.6rem">读者留言</h3>
+      <div class="comment-list" id="commentList" aria-live="polite">
+        <article class="comment">
+          <div class="comment-head"><span class="avatar">林</span><strong>林小满</strong><span class="comment-time">2026-03-22</span></div>
+          <p>参加完河堤晨光拍摄后，我每天上班路上都会低头看草地，青草如碧丝原来一直就在脚边。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head"><span class="avatar">周</span><strong>周行简</strong><span class="comment-time">2026-04-06</span></div>
+          <p>三行诗工作坊很棒，写完的那张卡片我夹在了书里，每次翻到都记得那天草叶的沙沙声。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head"><span class="avatar">陈</span><strong>陈雨桐</strong><span class="comment-time">2026-04-20</span></div>
+          <p>草木拓印的布包送给了朋友，她问我在哪里做的，我说这是青草如碧丝留下的春天纹路。</p>
+        </article>
+      </div>
+
+      <form class="comment-form" id="commentForm" aria-label="发表留言">
+        <label class="tiny" for="commentText">写下你的青草如碧丝观察</label>
+        <textarea id="commentText" placeholder="例如：今天在小区草坪看到青草如碧丝般的返青，叶尖还带着露水……" required></textarea>
+        <div>
+          <button class="btn btn-primary" type="submit">发布留言</button>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>青草如碧丝文化社</h3>
+        <p>以青草如碧丝为主题的春日观察机构，持续记录物候、影像、诗句与手作，让自然的细节重新进入日常。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#themes">主题专栏</a></li>
+          <li><a href="#journal">作品集锦</a></li>
+          <li><a href="#events">活动日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题入口</h3>
+        <ul>
+          <li><a href="#themes">青草如碧丝摄影课</a></li>
+          <li><a href="#themes">自然漫步路线</a></li>
+          <li><a href="#themes">草木拓印工作坊</a></li>
+          <li><a href="#themes">观察手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li>邮箱：hello@qingcaorubisi.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>地址：江南河堤公园东门 2 楼</li>
+          <li><a href="#contact">在线留言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青草如碧丝文化社 · 保留所有权利</span>
+      <span>本站内容围绕青草如碧丝主题整理，部分影像素材来自公开图库</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">分享作品</h3>
+    <p id="modalText">已为你准备好分享提示，可复制本页链接发送给朋友。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var posts = document.querySelectorAll('.post');
+  var filterStatus = document.getElementById('filterStatus');
+  function applyFilter(tag){
+    var count = 0;
+    posts.forEach(function(p){
+      var match = tag === 'all' || p.dataset.tags === tag;
+      p.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    filterStatus.textContent = '共 ' + count + ' 件作品';
+    if(count === 0){
+      filterStatus.textContent = '暂无匹配作品';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      c.classList.add('is-active');
+      applyFilter(c.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      chips[0].classList.add('is-active');
+      applyFilter('all');
+      showToast('请输入关键词后再搜索');
+      return;
+    }
+    var count = 0;
+    posts.forEach(function(p){
+      var text = p.textContent.toLowerCase();
+      var match = text.indexOf(kw) > -1;
+      p.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    chips.forEach(function(x){ x.classList.remove('is-active'); });
+    filterStatus.textContent = count ? ('搜索“' + searchInput.value.trim() + '”找到 ' + count + ' 件作品') : ('未找到与“' + searchInput.value.trim() + '”相关的作品');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* 分享弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  var modalTitle = document.getElementById('modalTitle');
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalTitle.textContent = '分享作品';
+      modalText.textContent = '《' + btn.dataset.title + '》已准备好，可以复制本页链接发送给朋友。';
+      modalMask.classList.add('open');
+      modalMask.setAttribute('aria-hidden','false');
+    });
+  });
+  function closeModal(){
+    modalMask.classList.remove('open');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyLink();
+    closeModal();
+  });
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 留言发布 */
+  var commentForm = document.getElementById('commentForm');
+  var commentText = document.getElementById('commentText');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = commentText.value.trim();
+    if(!text){ showToast('请先写下你的观察'); return; }
+    var art = document.createElement('article');
+    art.className = 'comment';
+    var name = '访客';
+    art.innerHTML = '<div class="comment-head"><span class="avatar">青</span><strong>' + name + '</strong><span class="comment-time">刚刚</span></div><p></p>';
+    art.querySelector('p').textContent = text;
+    commentList.appendChild(art);
+    commentText.value = '';
+    showToast('留言已发布，感谢分享你的青草如碧丝观察');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
